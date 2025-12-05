@@ -1,0 +1,21 @@
+#!/usr/bin/env zsh
+# Shell aliases
+# @tw
+
+# Kubectl
+alias k="kubectl"
+
+# Homebrew
+alias brewedit="nvim ~/Personal/dotfiles/Brewfile"
+alias brewsync="HOMEBREW_NO_AUTO_UPDATE=1 brew bundle --file=~/Personal/dotfiles/Brewfile --no-upgrade && brew bundle cleanup --file=~/Personal/dotfiles/Brewfile --force"
+
+# Navigation
+alias dotfiles="z ~/Personal/dotfiles"
+alias devprojects="z ~/Dev/Projects/"
+alias workdev="z ~/Work"
+
+# Git
+alias gadd="git add"
+alias gc="git commit -m"
+alias gcm="git commit --amend"
+alias gp="git push"

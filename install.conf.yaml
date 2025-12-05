@@ -1,0 +1,30 @@
+- defaults:
+    link:
+      create: true
+
+- clean:
+    - "~"
+    - "~/.config"
+
+- link:
+    ~/.zshrc: zshrc/.zshrc
+    ~/.config/starship: starship
+    ~/.config/nvim: neovim
+    ~/Library/Application Support/k9s: k9s
+    ~/.config/ghostty: ghostty
+    ~/.config/fastfetch: fastfetch
+    ~/.tmux.conf: tmux/.tmux.conf
+    ~/Pictures/Wallpapers: wallpapers
+    ~/.scripts: scripts
+
+- create:
+    - ~/.config
+    - ~/Pictures/Screenshots
+    - ~/.ssh
+
+- shell:
+    - description: "Applying macOS defaults"
+      command: "./scripts/macos_defaults.sh"
+
+    - description: "Installation complete! Run: source ~/.zshrc && brewsync"
+      command: "true"

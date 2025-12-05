@@ -1,0 +1,19 @@
+[2m2025-11-18T01:47:29Z[0m [92mINF[0m 🐶 K9s starting up...
+[2m2025-11-18T01:47:29Z[0m [93mWRN[0m Fail to locate metrics-server [2merror=[0m"No metrics api group metrics.k8s.io found on cluster"
+[2m2025-11-18T01:47:29Z[0m [92mINF[0m ✅ Kubernetes connectivity OK
+[2m2025-11-18T01:47:32Z[0m [93mWRN[0m No resources found for v1/pods in "default" namespace
+[2m2025-11-18T01:48:04Z[0m [93mWRN[0m Dropping log line due to slow consumer [2mcontainer=[0m"homelab/statulo-845d84548f-7hczg (statulo)"
+[2m2025-11-27T01:54:31Z[0m [92mINF[0m 🐶 K9s starting up...
+[2m2025-11-27T01:54:32Z[0m [93mWRN[0m Fail to locate metrics-server [2merror=[0m"No metrics api group metrics.k8s.io found on cluster"
+[2m2025-11-27T01:54:32Z[0m [92mINF[0m ✅ Kubernetes connectivity OK
+[2m2025-12-03T13:10:00Z[0m [92mINF[0m 🐶 K9s starting up...
+[2m2025-12-03T13:10:00Z[0m [93mWRN[0m Fail to locate metrics-server [2merror=[0m"No metrics api group metrics.k8s.io found on cluster"
+[2m2025-12-03T13:10:00Z[0m [92mINF[0m ✅ Kubernetes connectivity OK
+[2m2025-12-03T13:10:03Z[0m [93mWRN[0m No resources found for v1/pods in "homelab" namespace
+[2m2025-12-03T13:10:11Z[0m [91mERR[0m Stream logs failed [2merror=[0m"container \"csi-provisioner\" in pod \"synology-csi-controller-0\" is waiting to start: ContainerCreating" [2mcontainer=[0m"synology-csi/synology-csi-controller-0 (csi-provisioner)"
+[2m2025-12-03T13:10:12Z[0m [91mERR[0m Stream logs failed [2merror=[0m"container \"csi-provisioner\" in pod \"synology-csi-controller-0\" is waiting to start: ContainerCreating" [2mcontainer=[0m"synology-csi/synology-csi-controller-0 (csi-provisioner)"
+[2m2025-12-03T13:10:12Z[0m [91mERR[0m Stream logs failed [2merror=[0m"container \"csi-provisioner\" in pod \"synology-csi-controller-0\" is waiting to start: ContainerCreating" [2mcontainer=[0m"synology-csi/synology-csi-controller-0 (csi-provisioner)"
+[2m2025-12-03T13:29:19Z[0m [92mINF[0m 🐶 K9s starting up...
+[2m2025-12-03T13:29:19Z[0m [93mWRN[0m Fail to locate metrics-server [2merror=[0m"No metrics api group metrics.k8s.io found on cluster"
+[2m2025-12-03T13:29:19Z[0m [92mINF[0m ✅ Kubernetes connectivity OK
+[2m2025-12-03T13:29:22Z[0m [93mWRN[0m No resources found for v1/pods in "homelab" namespace

@@ -1,0 +1,14 @@
+k9s:
+  cluster: mars-k8s
+  namespace:
+    active: all
+    lockFavorites: false
+    favorites:
+      - homelab
+      - all
+      - default
+  view:
+    active: v1/pods homelab
+  featureGates:
+    nodeShell: false
+  proxy: null
